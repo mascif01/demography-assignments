@@ -2,7 +2,7 @@
 Computer assignments in R for the Demography course at ENSAI (Master's in Data Science for Public Decision Making). Each folder contains the script and the written report.
 
 ## Contents
-1. # Assignment 1: Mortality basics
+### 1. Mortality basics
 
 R script and report on basic mortality measures.
 
@@ -14,7 +14,7 @@ R script and report on basic mortality measures.
 
 Files: `first_assignment.R`, `first_assignment.pdf`
 
-2. # Assignment 2: Mortality smoothing
+### 2. Mortality smoothing
 
 R script and report on modelling and smoothing mortality rates.
 
@@ -26,7 +26,7 @@ R script and report on modelling and smoothing mortality rates.
 
 Files: `second_assignment.R`, `second_assignment.pdf`
 
-3. # Assignment 3: Fertility and population projections
+### 3. Fertility and population projections
 
 R script and report on fertility measures and projections.
 
@@ -37,6 +37,7 @@ R script and report on fertility measures and projections.
 - Cohort-component projection of the Danish female population to 2054
 
 Files: `third_assignment.R`, `third_assignment.pdf`
+
 ## Requirements
 R with `ggplot2`, `dplyr`, `tidyr`, `readr`, `MortalitySmooth`, `svcm`, `nlme`,
 `tidyverse`, `demography` and `forecast`.
