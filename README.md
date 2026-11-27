@@ -45,3 +45,7 @@ R with `ggplot2`, `dplyr`, `tidyr`, `readr`, `MortalitySmooth`, `svcm`, `nlme`,
 ## Data and course material
 The datasets and the helper file `FUNCTIONSleecarter.r` come from the course and are
 not included. Paths in the scripts point to my local folders and need to be adapted.
+
+## Notes
+This is a learning project. I wrote the code with AI support and then studied each part
+to understand it.
